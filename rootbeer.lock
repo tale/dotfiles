@@ -4,8 +4,8 @@
     "age": {
       "aarch64-macos": {
         "version": "1.3.1",
-        "key": "7peiglc6gv466v2yjkumxqr2gdxq6h5p",
-        "manifest": "sha256:41df0a1d8f5beb7c68a2a4f58b2fd60b03979406482e65cd1de3e4256facfbd2",
+        "key": "vl2b2svwjflvkuswxqhvydxjmstlfd75",
+        "manifest": "sha256:c813a2ae12985213e18bf88226b209bfd1648e256c851e9e73824fd59481b50b",
         "bins": [
           "age",
           "age-keygen"
@@ -15,8 +15,8 @@
     "aldente": {
       "aarch64-macos": {
         "version": "1.40.2",
-        "key": "qalg3cv7ykepfz4dwpsqhgxqifkd45ir",
-        "manifest": "sha256:76cd17f6eec3580526f072359619755868a8a74ce3b5ac0402abc25ba66c25b6",
+        "key": "qnlr6xskw2oreh7rpboqra6xnxjjqzxx",
+        "manifest": "sha256:3342b74a37313e34bc28e2987564489753f0b40fb08d6159829017ed7c7f38da",
         "apps": {
           "AlDente.app": "AlDente.app"
         },
@@ -30,8 +30,8 @@
     "bartender": {
       "aarch64-macos": {
         "version": "7.2.0",
-        "key": "rx5xghgvu7v5k32snzlh47vrf35ovkv3",
-        "manifest": "sha256:8c4d0f0b50461f76c2a618ff8055979bbf994cc331567ea128df76f14bbbf95d",
+        "key": "42hsuudhijbbcdztrozl3jwx7zuqyeic",
+        "manifest": "sha256:5f8bdd1fdffd86ab722c497d15bede3f59113a6be21e93835478127f447facad",
         "apps": {
           "Bartender 7.app": "Bartender 7.app"
         },
@@ -44,9 +44,9 @@
     },
     "betterdisplay": {
       "aarch64-macos": {
-        "version": "5.2.1",
-        "key": "az4to2wamfr4cbv6ehtj6ynjku276f3q",
-        "manifest": "sha256:19221f1993c70a41ab4819abdaf2c6b4bcd4657f9f4645e272c79fbcee4f6f52",
+        "version": "5.3.3",
+        "key": "tq36d7wfl7lhssjx454vdw7kl5g5kci7",
+        "manifest": "sha256:c8c8e0ad7d6340d1ef27e1492d778f75e1ac2a2e001a8384137e2f0960adb23d",
         "apps": {
           "BetterDisplay.app": "BetterDisplay.app"
         },
@@ -59,9 +59,9 @@
     },
     "bobrwm": {
       "aarch64-macos": {
-        "version": "0.1.0-main+6da7e2775ee9",
-        "key": "mr3jlhmfkdh2rqosgkqdtblsc5i56j2w",
-        "manifest": "sha256:e871560de6a966d84886520b4b3d9d2ed89bcd375f8e1bf84ce3e780b7307c58",
+        "version": "0.1.0-main+3aa7177176ae",
+        "key": "xp7b66wj7wj5x752kmhrh74nacbdw7ng",
+        "manifest": "sha256:bc8542a5a3a8b9e44227d9b7b24ac657b2d0bec4d2471c1f67636c307b9f81e1",
         "bins": [
           "bobrwm"
         ],
@@ -73,8 +73,8 @@
     "cleanshot": {
       "aarch64-macos": {
         "version": "5.0.2",
-        "key": "2qtfi4wylcvj632rvzgrsajzkwl2kj6e",
-        "manifest": "sha256:ce030fb67b2827a7f41046dd7fadfdde0edab0765e64d59b6944fd9d1381d07f",
+        "key": "wpqcw37hryn3mtmjztcjzzcpinx7bkzr",
+        "manifest": "sha256:13cc12597bdcebfda4f4c748e84aba402955ab3cca515e8f36d6acf11d7c468b",
         "apps": {
           "CleanShot X.app": "CleanShot X.app"
         },
@@ -87,19 +87,24 @@
     },
     "copilot-money": {
       "aarch64-macos": {
-        "version": "6.4.4+332-80a7fa78",
-        "key": "h4dlfanbcvuz5l7kaljjvxj3uhzvtspi",
-        "manifest": "sha256:20b116b697e84f1a4e7f12c95db5d77e157138a37dafa2825b81a3637f0d0ea4",
+        "version": "6.8.2+340-69efc0f9",
+        "key": "fddjtvxchvtb5lf4gogrkv66f2gmwzv6",
+        "manifest": "sha256:310c4f47c029a86007639cde155454b90c754cc6c271c7c9366d40f5b2d46afb",
         "apps": {
           "Copilot.app": "Copilot.app"
+        },
+        "app_settings": {
+          "Copilot.app": {
+            "updates": "self"
+          }
         }
       }
     },
     "curl": {
       "aarch64-macos": {
-        "version": "8.23.0",
-        "key": "olo3blbayysaxz6f5ytwkjy5qiwq4ydl",
-        "manifest": "sha256:a3852414cff3f46764865ea70ad616545f5a0b6820b898fa1f1068d14bca00cd",
+        "version": "8.24.0",
+        "key": "urijuq5aawnjv2sdpeuwktifwpzpwsnk",
+        "manifest": "sha256:3c31364b1b79e9a499c88e4c9da1041df838fe77cd5a0c45d05f077d2a0f9717",
         "bins": [
           "curl",
           "curl-config"
@@ -109,8 +114,8 @@
     "datagrip": {
       "aarch64-macos": {
         "version": "2026.3+263.7307.216",
-        "key": "vmxiazq6dok7sjxwinjr76ryhtjmrqcb",
-        "manifest": "sha256:30eb095f40540e92c7c795e792a21953345a66df8ecd6aabb07380c5e8ce3f14",
+        "key": "lugiyosf4dd6iafqompxitz4zdeshvci",
+        "manifest": "sha256:3b1e5a86958f7c97bf0bbf4fbf66f79c995ec46db81ae84cbc1ea3a953479133",
         "apps": {
           "DataGrip.app": "DataGrip.app"
         },
@@ -123,9 +128,9 @@
     },
     "delta": {
       "aarch64-macos": {
-        "version": "0.20.1",
-        "key": "q4wdedhgtsxitidei3cjrf542zym2cnm",
-        "manifest": "sha256:d78ce7f234ac7b9fe568ed4f65d15ecfca634fc2e5f23b6dca90ae97efbd1424",
+        "version": "0.23.0",
+        "key": "k6ypuy3pnlr466jhkqrveli7r4ikaww4",
+        "manifest": "sha256:ad6157bf566c1239948b302f875b9acfa90133f062e9575bf7580ce414b4065c",
         "bins": [
           "delta"
         ]
@@ -134,8 +139,8 @@
     "discord": {
       "aarch64-macos": {
         "version": "0.0.423",
-        "key": "3u2kgzfgoacimwskrivpel5wsyeyiud6",
-        "manifest": "sha256:805fe5fdc64e7d3c69d6384fdf5c0afa5b949fac35fc424ef36a75a5eadaa1dd",
+        "key": "qrvtape75dfqcejwek3sdkfw4perv2zc",
+        "manifest": "sha256:ed749ac5c3703a83e4e73b3d1ce39325e2f0e90981e0ae70a98f9811ca0a5b82",
         "apps": {
           "Discord.app": "Discord.app"
         },
@@ -159,8 +164,8 @@
     "fzf": {
       "aarch64-macos": {
         "version": "0.75.0",
-        "key": "fm2mudmi7ldopvab5kvcmqrogzlm62ob",
-        "manifest": "sha256:79a556a6c3e80407dd6efde4ea39f43a96f903aac5a00e40b0d6f60e1747d108",
+        "key": "hl4dkyv34lqcje447p6fkmlftatpdka5",
+        "manifest": "sha256:5d5b17a63e13c5133ae799b4bdfaed76fa1e44557ecd42633ec99b9a9c8cf468",
         "bins": [
           "fzf"
         ]
@@ -168,9 +173,9 @@
     },
     "gh": {
       "aarch64-macos": {
-        "version": "2.103.3",
-        "key": "na7vvzoj7sfae6rs75dlrqfqyoue7eg2",
-        "manifest": "sha256:f0d567dfa9ebb7fb91ea75b01c6a0c62f7687f78cb35cfa98888d0aaa0854da7",
+        "version": "2.107.0",
+        "key": "s2ds6z3zjgj52iqqsyelpjmwouu2x6xh",
+        "manifest": "sha256:6390ce3809e8df3a00b0ef63d7443b43ec24947916de5526fe986510c1af9027",
         "bins": [
           "gh"
         ]
@@ -178,9 +183,9 @@
     },
     "git": {
       "aarch64-macos": {
-        "version": "2.56.0",
-        "key": "wdkw6ci5ec67edrzrq4haav4ptmtigdy",
-        "manifest": "sha256:9fe55040fa88bc71588ad989089ef38371a349d8bb6e7bae139849591b9c5cb2",
+        "version": "2.56.1",
+        "key": "6e72c54rl75mmwyc7n4vp7ischquro3t",
+        "manifest": "sha256:3435e39d1ed6eab0f94761a3e51585f872906a2186cf42f2d74a619e436fd000",
         "bins": [
           "git",
           "git-receive-pack",
@@ -192,8 +197,8 @@
     "git-lfs": {
       "aarch64-macos": {
         "version": "3.8.1",
-        "key": "sr3dlpqtmvjckb3asrwph2p7gqimd6q5",
-        "manifest": "sha256:85dad34436f8a43c87ef3311c6fbb1b6171726f5bfcd55e27f45542299dacf58",
+        "key": "xxwiivwrqv3lcak6xdcr2vohy3j2ffii",
+        "manifest": "sha256:799c00c3467fd42bd674f3810118294ebb5264100d44942f5e8eaf4e5156581a",
         "bins": [
           "git-lfs"
         ]
@@ -201,9 +206,9 @@
     },
     "google-chrome": {
       "aarch64-macos": {
-        "version": "157.0.8103.51",
-        "key": "xw74yvugcwyfhvvukv6xebvjryqrn33t",
-        "manifest": "sha256:4d521194b021c62a0aecb193f1901e374b12e629faa780e246c6f23b9b773c0f",
+        "version": "158.0.8127.37",
+        "key": "k7ckg64vdj6gdbze3x3gp5isvpvdrkhb",
+        "manifest": "sha256:b62fb76c1662e39528d9d31bc79e3431cb88353269cb2f8773b77358235dcd50",
         "apps": {
           "Google Chrome.app": "Google Chrome.app"
         },
@@ -216,9 +221,9 @@
     },
     "helium": {
       "aarch64-macos": {
-        "version": "0.22.1.1",
-        "key": "gusrmzglnidu5fhuckkckv2knmlu23rr",
-        "manifest": "sha256:22931cef6e5055b8d16d436acfccd2a3c1d0473503236e8bae321c99961ed229",
+        "version": "0.23.1.1",
+        "key": "kwnxhtvpklm4a52iibrlo53vkyccokvm",
+        "manifest": "sha256:381c1d9b6f41f9b6559b5823016c525fdeeeceab4f415ce05193dbf7f0c91f90",
         "apps": {
           "Helium.app": "Helium.app"
         },
@@ -242,8 +247,8 @@
     "linear": {
       "aarch64-macos": {
         "version": "1.32.8",
-        "key": "wmh4p4uhoet4ix4i2aocugcvor55voa2",
-        "manifest": "sha256:939ac72a6cd819708ccbf6b2416fccbe739f852afebb99c1cffe28a8cb6d8db3",
+        "key": "7fkyhqev46qsuylofv43kouqvqlu2axm",
+        "manifest": "sha256:1d20162c08ab6e695fba1056cb7d8f45d50bd080869d8a3778432c3b47e4aed4",
         "apps": {
           "Linear.app": "Linear.app"
         },
@@ -276,9 +281,9 @@
     },
     "mise": {
       "aarch64-macos": {
-        "version": "2026.11.5",
-        "key": "tis55gppq4ljocmv7qdnxkjjxfxhzjbo",
-        "manifest": "sha256:cb7262185b3ae1e8dc88ebc36fa33f1b5f0a0b1712f7549ed619e3e3b7ea7aef",
+        "version": "2026.12.6",
+        "key": "tm2njexul326jqmac6cb3nsr2lvetruu",
+        "manifest": "sha256:2932b2ba904d4bd65d4dea462c5a5ca9d71c8020e9818cfe5cf36093983b0cca",
         "bins": [
           "mise"
         ]
@@ -297,8 +302,8 @@
     "notion-calendar": {
       "aarch64-macos": {
         "version": "1.144.0",
-        "key": "wbi3tarjteuldp25udgr5gpeleiolc3h",
-        "manifest": "sha256:6b24d50bf0d97dc9b69c2136cdd7e425aecb983ba32916cf0e48fbb38a4c4967",
+        "key": "3je524uhpnblh5xh6ob63v7did62eybi",
+        "manifest": "sha256:dd7ee563d3bc6cce71177e3b33652d77ab33309e9b8584ab097b288b2e64b784",
         "apps": {
           "Notion Calendar.app": "Notion Calendar.app"
         },
@@ -312,8 +317,8 @@
     "op": {
       "aarch64-macos": {
         "version": "2.39.0",
-        "key": "aum4gfc5bqmue7kfy7342y564srn26ud",
-        "manifest": "sha256:da92f19353e15b503684ece806b5ff281c7f3bed4ac587134c5c97acf03376e5",
+        "key": "45hvwxoekakz57zc3dgqm2twb52ixces",
+        "manifest": "sha256:c90ad0f0ce96f1b11ff69ba693223b4ba4989fa007d0476b51b6ec29d466fec9",
         "bins": [
           "op"
         ]
@@ -322,23 +327,24 @@
     "orbstack": {
       "aarch64-macos": {
         "version": "2.2.5+21124",
-        "key": "bsr2cfgqqw2wdukzdz64id3qw4zhpnn2",
-        "manifest": "sha256:83eea2e31da41e514d6b3759cf5c9ab819d8147449dfb0cb286fb9cd298b2b29",
+        "key": "cbpk5zsmvwke3d5wa5ynt5sitd6hmukf",
+        "manifest": "sha256:0a7052edc1e2ea86c0280ecc52d894843d0643292abd495474a91a0e44962b25",
         "apps": {
           "OrbStack.app": "OrbStack.app"
         },
         "app_settings": {
           "OrbStack.app": {
-            "updates": "self"
+            "updates": "self",
+            "location": "system"
           }
         }
       }
     },
     "prtui": {
       "aarch64-macos": {
-        "version": "0.5.0",
-        "key": "ycebdhdvgklfihlmtlaegjvha6jgojxr",
-        "manifest": "sha256:dab6045e7bc2764af0e7fb395663d4b199b0f4a809b52eb0dc3c4b54c7a2ef74",
+        "version": "0.6.0",
+        "key": "6bfkm3bc6smx2xc5ay25rhjyrp2csj3e",
+        "manifest": "sha256:4625759a70682c2860a3c747d074bb97303380ad7066d4ef6505bc8e001d0730",
         "bins": [
           "prtui"
         ]
@@ -368,8 +374,8 @@
     "rsync": {
       "aarch64-macos": {
         "version": "3.5.2",
-        "key": "zg3wnyk4ml7hvoffyfaclcsqquikyaqy",
-        "manifest": "sha256:aca12638b8c1ac45f76893bbb8b4a26405a23478a0017dbce646601750119ac7",
+        "key": "wrjfzl4ttfd2lg52lav7ok66dlpp2nhl",
+        "manifest": "sha256:254e61853a05d2b24c350233c73f8a63c31d693bd6de283dc03361623373bb5b",
         "bins": [
           "rsync"
         ]
@@ -378,8 +384,8 @@
     "slack": {
       "aarch64-macos": {
         "version": "4.53.292",
-        "key": "zucvp5npezrkgk2nbihrxxm3bojxiv44",
-        "manifest": "sha256:33d007dc6df0bff8f78858907a29d6c3a7a3a3396e4e40b0a439545fc969fe34",
+        "key": "ffw7hnbiny2xr5me4ocgrhmwjkqxjgba",
+        "manifest": "sha256:1295e1040f0c7390e717abdcd6d4a542711c0762cfbe07b04c8f18bde18e9a6f",
         "apps": {
           "Slack.app": "Slack.app"
         },
@@ -393,8 +399,8 @@
     "soulver": {
       "aarch64-macos": {
         "version": "3.16.3",
-        "key": "6xq6jp7wzqqxlctsxyaqfvfswpst5vfn",
-        "manifest": "sha256:161102d36f90bfeac38b7aab08e02708b9cc7682a1a4f2c1aea43b46a019e5ec",
+        "key": "vuugtsya4ilnzfhjbyw5vigwpf2dk2zo",
+        "manifest": "sha256:203fad18b92266a227b1367cf3b5e2878abb8363ffebb5faa3c1e5bc552c1c34",
         "apps": {
           "Soulver 3.app": "Soulver 3.app"
         },
@@ -408,8 +414,8 @@
     "spotify": {
       "aarch64-macos": {
         "version": "1.3.10.2586",
-        "key": "zp4vzdhk6t4zgpuyewqc4vpbrkf3uzvn",
-        "manifest": "sha256:792317af35422859f244bc8dfccdc0a361bcfaff46b887017d788fba216a9358",
+        "key": "fm7rcni6dshiz7y4337kn2pyyuop6byc",
+        "manifest": "sha256:dbc149faaacd29a07259500b11872f380d9af4b9b740ae1b2bf6b9e91108fa46",
         "apps": {
           "Spotify.app": "Spotify.app"
         },
@@ -423,8 +429,8 @@
     "steam": {
       "aarch64-macos": {
         "version": "6.0",
-        "key": "qmocepkbekwuet6jfdqpg5e7xw5w5pqj",
-        "manifest": "sha256:d6e6792dd513f3fbbeedf6d73dd6bb80174d6b8db73f71799b876950c21dceac",
+        "key": "keojrhzgmizkh3z7ic2yqdwyeuymtuub",
+        "manifest": "sha256:ff56986b74b334976a704b35ff56a31ba77b08ab04d2a85946cdfe1f5e1759bf",
         "apps": {
           "Steam.app": "Steam.app"
         }
@@ -433,8 +439,8 @@
     "stylua": {
       "aarch64-macos": {
         "version": "2.6.0",
-        "key": "vbyuz33ew6q2ob46rbzluqptdkgdc2ld",
-        "manifest": "sha256:80c9f39a35f009e3523876675bc2711b286475e2406ad73a8e9604ef19922648",
+        "key": "dls2g46lpzlhsvlc766nzpwtoblxjkzj",
+        "manifest": "sha256:5ac1a219a0ca1daeb7a7b25d70c9b6d9e74522edcc283096d31fdc8782ee7c03",
         "bins": [
           "stylua"
         ]
@@ -443,8 +449,8 @@
     "the-unarchiver": {
       "aarch64-macos": {
         "version": "4.3.9",
-        "key": "zzidycedm7ivgdgpt2zyp7w2syt6gy4n",
-        "manifest": "sha256:904881eb77e6a467137a506070fec83dd09f52c3e119cf50d9fb2e0fbb45a1c5",
+        "key": "3wrojouwqdxlfyfazjixzg3gpamc5h5h",
+        "manifest": "sha256:6c4b2deb2402aaba434cad92ff6b5a48d03cd2c5113eade699adc9c8cacaaea3",
         "apps": {
           "The Unarchiver.app": "The Unarchiver.app"
         }
@@ -453,18 +459,23 @@
     "tinycast": {
       "aarch64-macos": {
         "version": "0.12.15",
-        "key": "mwp5xv6pfxyrt627cji4b7dik2kujnwb",
-        "manifest": "sha256:4582957d2bfe1253eef70b31aca4dfa61be1de16ce69cce03e4638d091099f88",
+        "key": "lszk4jk73vmqhbhsngyysdwfw72nxf5b",
+        "manifest": "sha256:bbe8ee47f82e30ad723fb84b12a145432c49bb19f7c73bb2fcdf62027e045e9a",
         "apps": {
           "Tinycast.app": "Tinycast.app"
+        },
+        "app_settings": {
+          "Tinycast.app": {
+            "updates": "self"
+          }
         }
       }
     },
     "tree-sitter": {
       "aarch64-macos": {
         "version": "0.27.2",
-        "key": "7oqkg2eps4rdwv44r2r5ccud7fgnptci",
-        "manifest": "sha256:0616f06d22226171920fe98930e97de61d09aedafea7c323cd33edab5614d66d",
+        "key": "le7mhwy4njnqcsfe5ubtylkojas7spvs",
+        "manifest": "sha256:9f80e707aac621dd87d3696639f86e907e6983fd138566694886a5e5133e937a",
         "bins": [
           "tree-sitter"
         ]
@@ -472,9 +483,9 @@
     },
     "uv": {
       "aarch64-macos": {
-        "version": "0.13.7",
-        "key": "klpxn4efvkdvqak5kegeocijlxljowqm",
-        "manifest": "sha256:1d51df5de4f39a145de96fff94829267b05253d1dd34d27558a8efaad146e6d0",
+        "version": "0.13.9",
+        "key": "qfjtv3no5guucdiixvgio4wcgdek46ye",
+        "manifest": "sha256:4892031bf82273cec63790296319a0b82817af98cb73cd337cbbdb9224a5b593",
         "bins": [
           "uv",
           "uvx"
@@ -483,9 +494,9 @@
     },
     "xz": {
       "aarch64-macos": {
-        "version": "5.8.4",
-        "key": "p4ufrgmqzczwzdhdihk5cgau4mrdgjuo",
-        "manifest": "sha256:6b275a19500e2d4bcb9fa1ac07d0265ae84af302623508e1b32351bda91d10f3",
+        "version": "5.8.5",
+        "key": "jw24u7u7dvoak7bqjxhbj7daekn4e3rt",
+        "manifest": "sha256:5e59ddb40e00153f4f99f1dd2b9e18bbd76eb8dacc63927d56db816a204079f0",
         "bins": [
           "lzmadec",
           "lzmainfo",
@@ -497,8 +508,8 @@
     "yq": {
       "aarch64-macos": {
         "version": "4.54.3",
-        "key": "7prgezpm34qeoppnckesmmfh54k7mtii",
-        "manifest": "sha256:c1edca13be79bb64b6de7e062f4066ceaabcf5884b1161574744efd2b10a6b80",
+        "key": "gjnhutn74go7api7crg6vcrokq22skbl",
+        "manifest": "sha256:2e067fca832a2de07fc9fad3ce4c7dabe57b25023542b4d7b97b1be717146ef9",
         "bins": [
           "yq"
         ]

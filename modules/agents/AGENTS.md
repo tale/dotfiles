@@ -32,12 +32,16 @@
 - [work] Continue in the current worktree unless asked to start another.
   For a new ticket, read Linear and use its suggested branch name unless
   supplied. Hand off existing context only when useful.
-- Create/reuse worktrees with `~/.local/bin/git-worktree` (`-n` for new
-  branches). Keep the primary checkout on the default branch.
-- Use the Rex skill to prepare the session without switching focus.
-  Never rename Rex sessions.
-- Provide a startup command for the same agent, or launch it when asked.
-  Have the new agent read and delete any handoff file.
+- Open worktrees with the zsh `git_worktree` function, or `gwtn` for new
+  branches (run through `zsh -ic`). It wraps `~/.local/bin/git-worktree` and
+  opens a Rex session in the worktree. Keep the primary checkout on the
+  default branch.
+- With the Rex skill, give that session three tabs in the worktree, named
+  `nvim`, `claude` (or the agent's name), and `shell`, running nvim, the
+  agent, and a shell. Never rename Rex sessions.
+- Write any handoff file before starting the agent. Launch the same agent
+  and model when asked, or provide its startup command. Have it read and
+  delete the handoff file.
 - Preserve unrelated changes. Leave worktrees until removal is requested.
 - Use `gh` for GitHub links and operations.
 - Defer lint/test fixes until the end.
