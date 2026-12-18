@@ -1,4 +1,6 @@
 workspaces = 7
+float = ["com.1password.1password", "com.apple.systempreferences"]
+sticky = ["com.apple.finder"]
 
 [display]
 secondary = [3, 6]
@@ -12,46 +14,11 @@ secondary = [3, 6]
 "alt-shift-d" = "send 7"
 "ctrl-alt-shift-space" = "move-workspace-to-display"
 
-[[rule]]
-app = "com.superlogical.rex"
-workspace = 1
-
-[[rule]]
-app = "net.imput.helium"
-workspace = 2
-
-[[rule]]
-app = "com.tinyspeck.slackmacgap"
-workspace = 3
-
-[[rule]]
-app = "com.linear"
-workspace = 4
-
-[[rule]]
-app = "com.cron.electron"
-workspace = 5
-
-[[rule]]
-app = "com.spotify.client"
-workspace = 6
-
-[[rule]]
-app = "notion.id"
-workspace = 6
-
-[[rule]]
-app = "com.apple.mail"
-workspace = 7
-
-[[rule]]
-app = "com.1password.1password"
-float = true
-
-[[rule]]
-app = "com.apple.finder"
-sticky = true
-
-[[rule]]
-app = "com.apple.systempreferences"
-float = true
+[workspace]
+1 = ["com.superlogical.rex"]
+2 = ["net.imput.helium"]
+3 = ["com.tinyspeck.slackmacgap"]
+4 = ["com.linear"]
+5 = ["com.cron.electron"]
+6 = ["com.spotify.client", "notion.id"]
+7 = ["com.apple.mail"]
