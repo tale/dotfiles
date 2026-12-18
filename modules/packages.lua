@@ -27,5 +27,5 @@ rb.packages({
 })
 
 if rb.host.os == "macos" then
-  rb.packages({ "bobrwm" })
+  rb.packages({ "nook" })
 end

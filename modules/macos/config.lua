@@ -3,6 +3,13 @@ local profile = require("rootbeer.profile")
 local rb = require("rootbeer")
 
 rb.link_file("modules/macos/bobrwm-config.zon", "~/.config/bobrwm/config.zon")
+rb.link_file(
+  profile.select({
+    personal = "modules/macos/nook-personal.toml",
+    work = "modules/macos/nook-work.toml",
+  }),
+  "~/.config/nook/config.toml"
+)
 
 rb.link_file(
   "modules/macos/1password-agent.toml",

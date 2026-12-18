@@ -57,19 +57,6 @@
         }
       }
     },
-    "bobrwm": {
-      "aarch64-macos": {
-        "version": "0.1.0-main+3aa7177176ae",
-        "key": "xp7b66wj7wj5x752kmhrh74nacbdw7ng",
-        "manifest": "sha256:bc8542a5a3a8b9e44227d9b7b24ac657b2d0bec4d2471c1f67636c307b9f81e1",
-        "bins": [
-          "bobrwm"
-        ],
-        "apps": {
-          "Bobrwm.app": "Bobrwm.app"
-        }
-      }
-    },
     "cleanshot": {
       "aarch64-macos": {
         "version": "5.0.2",
@@ -297,6 +284,19 @@
         "bins": [
           "nvim"
         ]
+      }
+    },
+    "nook": {
+      "aarch64-macos": {
+        "version": "0.1.0",
+        "key": "lxjax7vw4r2xzp3vgqeyaynqb5uxgc3a",
+        "manifest": "sha256:a22ff358d3588459ab63403164609e41d5a51fa0437ce43e950cd8c17bf284f6",
+        "bins": [
+          "nook"
+        ],
+        "apps": {
+          "Nook.app": "Nook.app"
+        }
       }
     },
     "notion-calendar": {
