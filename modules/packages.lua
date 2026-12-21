@@ -18,6 +18,7 @@ rb.packages({
   "prtui",
   "rage",
   "ripgrep",
+  "rootbeer",
   "rsync",
   "stylua",
   "tree-sitter",

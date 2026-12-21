@@ -288,9 +288,9 @@
     },
     "nook": {
       "aarch64-macos": {
-        "version": "0.1.0",
-        "key": "lxjax7vw4r2xzp3vgqeyaynqb5uxgc3a",
-        "manifest": "sha256:a22ff358d3588459ab63403164609e41d5a51fa0437ce43e950cd8c17bf284f6",
+        "version": "0.2.0",
+        "key": "km3jwyxj4dh7cjayefiazvvkiisbjqi4",
+        "manifest": "sha256:b5f61bbfd00fcd263803895e4aa30ac57b0df1524b704c39670fb72650791f03",
         "bins": [
           "nook"
         ],
@@ -368,6 +368,17 @@
         "manifest": "sha256:d0c587a0a27f36e14d65c24ff37c5043e0ce2fffc46d076c45effa9d3621007f",
         "bins": [
           "rg"
+        ]
+      }
+    },
+    "rootbeer": {
+      "aarch64-macos": {
+        "version": "0.1.0-main+7ba01809e97b",
+        "key": "ljwh6ymyqnpzi67ydml2oupmrztcpvo3",
+        "manifest": "sha256:4976fcc85e3a1ffbdcbfe961430e675bf03f5024a476dca635a45a5f5ec214ec",
+        "bins": [
+          "rb",
+          "rb-helper"
         ]
       }
     },
